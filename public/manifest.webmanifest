@@ -1,0 +1,10 @@
+{
+  "name": "DropMorph — Private File, Image & Document Converter",
+  "short_name": "DropMorph",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#059669",
+  "description": "Convert images, PDFs, documents, audio and video directly in your browser. No uploads.",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
