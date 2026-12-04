@@ -75,3 +75,5 @@ listing and related links are generated automatically.
 - Compress PDF re-renders pages as images: great for scans, but text stops being
   selectable. If it would make the file bigger, the original is returned.
 - The privacy and terms pages are a solid starting point, not legal advice.
+
+-
